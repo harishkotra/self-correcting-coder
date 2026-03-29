@@ -1,0 +1,5 @@
+{
+  "name": "Ollama Self-Correcting Coder",
+  "description": "An autonomous AI agent that writes code, executes it, and learns from its mistakes using local Ollama.",
+  "requestFramePermissions": []
+}
